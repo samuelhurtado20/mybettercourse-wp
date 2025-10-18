@@ -1,0 +1,49 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+
+# Configuration files
+wp-config.php
+wp-config-sample.php
+
+# Uploads and cache
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backups/
+
+# Node and build
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+/dist/
+/build/
+
+# Composer
+vendor/
+composer.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# PHPStorm
+/.phpunit.result.cache
+
+# Misc
+.env
+.env.local
+
+# Ignore database dumps (uncomment if you generate dumps locally)
+# *.sql
+# *.sql.gz
